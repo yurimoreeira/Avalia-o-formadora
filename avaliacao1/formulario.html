@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário do Aluno</title>
+</head>
+<body>
+    <h2>Informações do Aluno</h2>
+    <form action="resultado.php" method="post">
+        <label for="nome">Nome do Aluno:</label><br>
+        <input type="text" id="nome" name="nome" placeholder="Nome do aluno" required><br><br>
+
+        <label for="matricula">Matrícula:</label><br>
+        <input type="text" id="matricula" name="matricula" placeholder="Matricula" required><br><br>
+
+        <label for="nota1">Nota 1:</label><br>
+        <input type="number" id="nota1" name="nota1" placeholder="Nota 1" required><br><br>
+
+        <label for="nota2">Nota 2:</label><br>
+        <input type="number" id="nota2" name="nota2" placeholder="Nota 2" required><br><br>
+
+        <input type="submit" value="Calcular Média">
+    </form>
+</body>
+</html>
